@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Henrik fyller 50, öppet hus 20 mars</title>
+<style>
+:root {
+  --bg: #f1f3f0; --ink: #1d2624; --muted: #5d6a66; --accent: #2f5d62; --line: #cfd6d1; --on-accent: #f1f3f0;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #141a19; --ink: #e6ece9; --muted: #98a5a0; --accent: #8fc1c3; --line: #2c3835; --on-accent: #141a19; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #141a19; --ink: #e6ece9; --muted: #98a5a0; --accent: #8fc1c3; --line: #2c3835; --on-accent: #141a19; color-scheme: dark; }
+*, *::before, *::after { box-sizing: inherit; }
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-size: 1.125rem; line-height: 1.65;
+}
+main { max-width: 34rem; margin: 0 auto; padding: 4.5rem 1.5rem 4rem; }
+h1 { font-size: clamp(2.6rem, 11vw, 4rem); line-height: 1.05; font-weight: 400; letter-spacing: -0.02em; margin: 0 0 1.25rem; color: var(--accent); }
+.lead { font-size: 1.3rem; line-height: 1.5; margin: 0 0 3rem; max-width: 28rem; }
+.when { font-size: 1.5rem; line-height: 1.35; margin: 0 0 0.25rem; }
+.where { margin: 0 0 3rem; color: var(--muted); }
+a { color: var(--accent); text-underline-offset: 0.2em; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+h2 { font-size: 1.15rem; font-weight: 700; margin: 0 0 0.75rem; }
+section { border-top: 1px solid var(--line); padding: 1.75rem 0; }
+dl.plan { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0.6rem 1rem; margin: 0; }
+dl.plan dt { color: var(--muted); font-variant-numeric: tabular-nums; }
+dl.plan dd { margin: 0; }
+p { margin: 0 0 0.75rem; }
+p:last-child { margin-bottom: 0; }
+.btn {
+  display: inline-block; margin-top: 0.5rem; padding: 0.75rem 1.4rem;
+  background: var(--accent); color: var(--on-accent); text-decoration: none;
+  border-radius: 6px; font-family: inherit; font-size: 1.05rem;
+}
+.btn:hover { filter: brightness(1.1); }
+@media (max-width: 30rem) { main { padding-top: 3rem; } dl.plan { grid-template-columns: 4.5rem 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Henrik fyller 50</h1>
+  <p class="lead">Härmed inbjuds du till ett litet tillfälle att konstatera att tiden går. Fika serveras. Det blir öppet hus: kom när du vill och gå när du vill.</p>
+
+  <p class="when">Lördag 20 mars 2027, klockan 14 till 00</p>
+  <p class="where">
+    Utby kulturförening, Österlyckan 3, Göteborg<br>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=%C3%96sterlyckan+3+G%C3%B6teborg">Visa på karta</a>
+  </p>
+
+  <section aria-labelledby="program">
+    <h2 id="program">Under dagen</h2>
+    <dl class="plan">
+      <dt>14:00</dt><dd>Dörrarna öppnas. Fika på eftermiddagen.</dd>
+      <dt>Kvällen</dt><dd>Plockmat, öl och vin.</dd>
+      <dt>22:00</dt><dd>Det bor folk i huset, så från och med nu ska det inte vara högljutt.</dd>
+      <dt>00:00</dt><dd>Slut. Ta med dig hem det som går att ta med.</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="hit">
+    <h2 id="hit">Hit</h2>
+    <p>Förslag på parkering: Lemmingsvallen eller Fjällbo Park.</p>
+    <p>Med kollektivtrafik kan du söka på adressen Österlyckan 3 i <a href="https://www.vasttrafik.se">Västtrafiks reseplanerare</a>.</p>
+  </section>
+
+  <section aria-labelledby="anmalan">
+    <h2 id="anmalan">Säg till om du kommer</h2>
+    <p>Skriv ditt namn och hur många ni blir, gärna innan 6 mars.</p>
+    <a class="btn" href="https://forms.gle/BYT-MIG">Anmäl dig</a>
+  </section>
+
+  <section aria-labelledby="galler">
+    <h2 id="galler">Den här sidan gäller</h2>
+    <p>Det är den här sidan som gäller. Den kan komma att uppdateras med mer information, så det kan löna sig att titta in igen innan du kommer.</p>
+  </section>
+</main>
+</body>
+</html>
